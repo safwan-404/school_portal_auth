@@ -1,0 +1,8 @@
+أول سطرين في student.php (قبل أي HTML):
+
+<?php
+require_once 'auth_check.php';
+?>
+
+ده كفاية: أي حد مش داخل هيترد على login.php أوتوماتيك، سواء admin أو student.
+فورم البحث وجدول النتائج سيبهم زي ما هما.

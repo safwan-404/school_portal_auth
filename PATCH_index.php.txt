@@ -1,0 +1,16 @@
+أول سطور في index.php (قبل أي HTML أو أي كود تاني):
+
+<?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+require_once 'auth_check.php';
+
+if ($_SESSION['role'] !== 'admin') {
+    header("Location: student.php");
+    exit();
+}
+?>
+
+لو index.php فيه كود HTML أو require قبل ده، انقله بعد البلوك ده.
+ولو فيه mysqli_connect موجود، سيبه زي ما هو. متغيّرش منطق الإضافة والحذف والعرض.
